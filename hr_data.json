@@ -1,0 +1,12 @@
+{
+ "greeting": {"patterns": ["hi","hello","hey","good morning"], "response": "Hello! I am your HR assistant. Ask me about leave, salary, benefits, holidays or raise a ticket."},
+ "leave_policy": {"patterns": ["what is the leave policy","how many leaves do I get","casual leave","sick leave","annual leave balance"], "response": "Employees get 12 casual, 10 sick and 15 earned leaves per year."},
+ "apply_leave": {"patterns": ["how to apply for leave","I want to take leave","request time off","need a day off"], "response": "Apply in the HR portal under Leave > Apply, at least 2 days ahead (except sick leave)."},
+ "payroll": {"patterns": ["when is salary credited","payday","download payslip","salary slip"], "response": "Salary is credited on the last working day. Payslips are in the HR portal under Payroll."},
+ "benefits": {"patterns": ["what benefits are offered","health insurance","medical cover","provident fund"], "response": "Benefits include health insurance, provident fund, gratuity and a learning allowance."},
+ "holidays": {"patterns": ["holiday list","public holidays","is the office closed"], "response": "There are 10 public holidays a year. See the holiday calendar in the HR portal."},
+ "work_hours": {"patterns": ["office timings","working hours","work from home policy","remote work"], "response": "Hours are 9:30 AM to 6:30 PM, Monday to Friday. Work from home is allowed 2 days a week with manager approval."},
+ "resignation": {"patterns": ["how to resign","notice period","exit process"], "response": "Submit your resignation in the portal. The notice period is 60 days."},
+ "contact_hr": {"patterns": ["contact HR","talk to a human","HR email"], "response": "Email hr@example.com or type 'raise ticket <your issue>'."},
+ "thanks": {"patterns": ["thank you","thanks","bye"], "response": "You're welcome. Have a good day!"}
+}
